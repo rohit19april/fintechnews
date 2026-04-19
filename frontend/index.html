@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Economic News Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <h1>Global Stock Market News</h1>
+      <p>Latest economic and stock market headlines from the backend API.</p>
+    </div>
+    <button id="refreshButton">Refresh News</button>
+  </header>
+
+  <main>
+    <section class="summary">
+      <p>Backend endpoint: <code>/news</code> on <code>http://localhost:5000</code></p>
+      <p>Displays global stock market and economic headlines with local caching for 5 minutes.</p>
+      <p id="statusText" class="status-text">Fetching fresh news...</p>
+    </section>
+
+    <section id="newsContainer" class="news-grid">
+      <div class="loading">Loading news...</div>
+    </section>
+
+    <div class="actions">
+      <button id="loadMoreButton" class="secondary">Load more</button>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
